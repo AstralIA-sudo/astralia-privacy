@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AstralIA — Privacy Policy</title>
+<title>AstralAI — Privacy Policy</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -24,7 +24,7 @@
     color: #fff;
     margin-bottom: 8px;
   }
-  .subtitle { font-size: 14px; color: #5f5578; }
+  .subtitle { font-size: 14px; color: #9a8fb8; }
   .badge {
     display: inline-flex;
     align-items: center;
@@ -88,7 +88,7 @@
   }
   .pill-green  { background: rgba(63,201,224,0.12); color: #3fc9e0; border: 1px solid rgba(63,201,224,0.25); }
   .pill-purple { background: rgba(108,92,231,0.12); color: #8b7bf0; border: 1px solid rgba(108,92,231,0.25); }
-  .pill-gray   { background: rgba(255,255,255,0.05); color: #5f5578; border: 1px solid rgba(255,255,255,0.08); }
+  .pill-gray   { background: rgba(255,255,255,0.05); color: #9a8fb8; border: 1px solid rgba(255,255,255,0.08); }
   .highlight {
     background: rgba(108,92,231,0.08);
     border-left: 3px solid #6c5ce7;
@@ -104,155 +104,70 @@
     padding-top: 40px;
     border-top: 1px solid rgba(255,255,255,0.07);
     font-size: 12px;
-    color: #5f5578;
+    color: #9a8fb8;
   }
   footer .star { font-size: 20px; display: block; margin-bottom: 8px; }
+  section ul { margin: 4px 0 12px 20px; }
+  section li { font-size: 14px; padding: 3px 0; }
+  .nav { text-align: center; font-size: 13px; margin-bottom: 32px; }
+  .wide { overflow-x: auto; }
 </style>
 </head>
 <body>
 <div class="container">
-
   <header>
     <div class="logo">✦</div>
     <h1>Privacy Policy</h1>
-    <p class="subtitle">AstralIA — Personalized horoscope powered by artificial intelligence</p>
-    <div class="badge">✦ Last updated: June 2026</div>
+    <p class="subtitle">AstralAI (formerly AstralIA) — astrology app for Android</p>
+    <div class="badge">✦ Last updated: December 2026</div>
   </header>
-
-  <div class="tl-dr">
-    <h3>IN SHORT</h3>
-    <ul>
-      <li>Your personal data never leaves your device</li>
-      <li>Your birth date is stored only on your phone</li>
-      <li>No account, no email address required</li>
-      <li>No data is sold or shared with third parties</li>
-      <li>You can delete everything at any time from the app</li>
-    </ul>
-  </div>
-
+  <div class="nav"><a href="privacy-fr.html">Français</a> · <a href="terms.html">Terms of use</a></div>
+  <div class="tl-dr"><h3>IN SHORT</h3><ul><li>Your profile, journal and dreams are stored on your phone, not on our servers</li><li>Your date, time and place of birth are not sent to our servers; what the app calculates from them, such as your sign, is</li><li>To write your readings, some information, including the text of your dreams and journal entries when you ask for a reading of them, goes through our server to an AI provider</li><li>The readings are written by an artificial intelligence</li><li>No account, no ads, no sale of your data</li><li>You can delete everything from the app</li></ul></div>
   <section>
-    <h2>1. Who We Are</h2>
-    <p>AstralIA is a personalized astrology mobile app available on Google Play. The app generates horoscopes, natal chart readings, compatibility analyses, and divination readings using artificial intelligence.</p>
-    <p>Contact: <a href="mailto:monhoroscope.app@gmail.com">monhoroscope.app@gmail.com</a></p>
+    <h2>1. Who we are</h2>
+    <p>AstralAI (package <code>com.astralia.app</code>) is an astrology app published on Google Play. It is published by Kamel Azira, in France, who is responsible for the processing of your data (data controller). For any question about your data, write to <a href="mailto:monhoroscope.app@gmail.com">monhoroscope.app@gmail.com</a>.</p>
   </section>
-
   <section>
-    <h2>2. Data We Collect</h2>
-    <table class="data-table">
-      <thead>
-        <tr>
-          <th>Data</th>
-          <th>Where stored</th>
-          <th>Sent to server</th>
-          <th>Purpose</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Date of birth</td>
-          <td><span class="pill pill-green">Device only</span></td>
-          <td><span class="pill pill-purple">AES-256 encrypted</span></td>
-          <td>Planetary position calculations</td>
-        </tr>
-        <tr>
-          <td>Time of birth</td>
-          <td><span class="pill pill-green">Device only</span></td>
-          <td><span class="pill pill-purple">AES-256 encrypted</span></td>
-          <td>Rising sign calculation (optional)</td>
-        </tr>
-        <tr>
-          <td>Birth location</td>
-          <td><span class="pill pill-green">Device only</span></td>
-          <td><span class="pill pill-purple">AES-256 encrypted</span></td>
-          <td>Rising sign calculation (optional)</td>
-        </tr>
-        <tr>
-          <td>First name</td>
-          <td><span class="pill pill-green">Device only</span></td>
-          <td><span class="pill pill-gray">Never sent</span></td>
-          <td>Interface personalization only</td>
-        </tr>
-        <tr>
-          <td>Photos (palm / coffee)</td>
-          <td><span class="pill pill-gray">Not stored</span></td>
-          <td><span class="pill pill-purple">Encrypted, processed, discarded</span></td>
-          <td>Palm / Turkish coffee reading only</td>
-        </tr>
-        <tr>
-          <td>Device identifier</td>
-          <td><span class="pill pill-green">Device only</span></td>
-          <td><span class="pill pill-green">Anonymous SHA-256 hash</span></td>
-          <td>Request rate limiting</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="highlight">
-      Astrological calculations (planet positions, numerology, tarot, natal chart) are performed <strong>entirely on your device</strong>. No personal data is sent for these features.
-    </div>
+    <h2>2. What stays on your phone</h2>
+    <p>This information is stored in the app on your device:</p><ul><li>your profile: first name, date, time and place of birth, gender and goals if you give them;</li><li>the people you add for compatibility: name, sign or date of birth, and time and place of birth if you give them;</li><li>your journal: moods, topics, notes, dreams and their interpretations;</li><li>your settings and the readings already received.</li></ul><p>Astrological calculations (signs, natal chart, Moon, compatibility scores) run on the phone.</p><p>If the backup of your phone is turned on in Android, app data is included in it only when that backup is end-to-end encrypted. It can also be copied when you move to a new phone.</p>
   </section>
-
   <section>
-    <h2>3. Security &amp; Encryption</h2>
-    <p>When personal data must be transmitted to generate your AI horoscope, it is:</p>
-    <ul style="list-style:none; margin: 12px 0;">
-      <li style="padding: 5px 0;">🔒 Encrypted with <strong>AES-256-GCM</strong> before leaving your device</li>
-      <li style="padding: 5px 0;">🔐 Transmitted over <strong>HTTPS / TLS 1.3</strong></li>
-      <li style="padding: 5px 0;">✦ <strong>Not stored</strong> on our servers after processing</li>
-      <li style="padding: 5px 0;">🛡 Signed with <strong>HMAC-SHA256</strong> to authenticate every request</li>
-    </ul>
-    <p>Your data is never stored in plain text on our infrastructure.</p>
+    <h2>3. What is sent, and why</h2>
+    <p>The app sends only what each feature needs:</p><div class="wide"><table class="data-table"><thead><tr><th>Feature</th><th>What is sent</th></tr></thead><tbody><tr><td>Horoscope</td><td>Your sign, the period and language; gender and goals if you gave them</td></tr><tr><td>Astrological readings and daily guidance</td><td>What the app calculated from your birth (signs, planets, houses, Moon and the links between them). For guidance, also your mood score of today and yesterday if you noted one, and whether you noted a dream (yes or no), even without a subscription</td></tr><tr><td>Compatibility (premium)</td><td>The two signs, the two first names or nicknames, the scores and the links between the two charts</td></tr><tr><td>Journal conclusion (premium)</td><td>The text of the entry, its mood score and its topics</td></tr><tr><td>Journal summary (premium)</td><td>Averages and number of entries, not the texts</td></tr><tr><td>Dream interpretation (premium)</td><td>The text of the dream</td></tr><tr><td>Every request</td><td>A device identifier turned into an irreversible code, and an anonymous subscription identifier, used to limit abuse and check premium access</td></tr></tbody></table></div><p>Your message to our server is encrypted in transit (HTTPS), and its content is encrypted a second time (AES-256-GCM). Our server has to decrypt it to prepare the reading.</p><div class="highlight">Dreams and journal entries can be very personal. Please avoid writing other people’s full names, health details or anything you do not want processed by an AI provider.</div>
   </section>
-
   <section>
-    <h2>4. AI Providers</h2>
-    <p>To generate your readings, we use third-party AI providers. Transmitted data is encrypted and contains only the strictly necessary information (sun sign, reading type, language).</p>
-    <p>Providers used, all GDPR compliant:</p>
-    <ul style="list-style:none; margin: 10px 0 10px 4px;">
-      <li style="padding: 4px 0;">🇫🇷 <strong>Mistral AI</strong> — European servers</li>
-      <li style="padding: 4px 0;">🇪🇺 <strong>Cloudflare Workers AI</strong> — EU data residency available</li>
-      <li style="padding: 4px 0;">🌍 <strong>Groq, Cerebras, Gemini, OpenRouter</strong> — DPA available</li>
-    </ul>
-    <p>Your first name is <strong>never</strong> included in data sent to AI providers (GDPR data minimisation).</p>
+    <h2>4. How long our server keeps it</h2>
+    <ul><li>Dream and journal texts: used to write the reply, then not kept by our server.</li><li>Compatibility texts, which can contain first names, journal summaries, the guidance sentence and the personalised horoscope: kept in temporary memory for about a day at most, to avoid writing the same text twice.</li><li>General readings, such as “Moon in Libra”: they contain nothing about you and may be kept for several months.</li><li>Technical logs (time, type of request, sign or mood score concerned, anonymous subscription identifier, IP address, errors): kept by our host, Google Cloud, for a limited time for security and troubleshooting. We do not write the text of your dreams or journal entries in them.</li><li>Counters used against abuse, linked to the device code and the IP address: kept in temporary memory for about a day at most.</li></ul>
   </section>
-
   <section>
-    <h2>5. Your Rights (GDPR)</h2>
-    <p>Under the General Data Protection Regulation (GDPR), you have the following rights:</p>
-    <table class="data-table">
-      <thead><tr><th>Right</th><th>How to exercise it</th></tr></thead>
-      <tbody>
-        <tr><td>Access your data</td><td>All your data is visible in the app (You tab)</td></tr>
-        <tr><td>Deletion</td><td>Long press the settings icon → "Reset profile"</td></tr>
-        <tr><td>Portability</td><td>Your data is stored locally — it belongs entirely to you</td></tr>
-        <tr><td>Objection</td><td>Uninstall the app — all data is deleted</td></tr>
-        <tr><td>Complaint</td><td><a href="https://www.cnil.fr">CNIL (cnil.fr)</a> for French residents</td></tr>
-      </tbody>
-    </table>
+    <h2>5. Who else receives data</h2>
+    <div class="wide"><table class="data-table"><thead><tr><th>Service</th><th>Role</th></tr></thead><tbody><tr><td>Google (Gemini), Mistral AI, Groq, Cerebras, Cohere, NVIDIA, Cloudflare Workers AI, OpenRouter</td><td>Write the readings. For each request one of them is used, or the next one if it does not answer. They receive the content listed in section 3, but neither your device identifier nor your subscription identifier</td></tr><tr><td>Google Cloud</td><td>Hosts our server, in Belgium</td></tr><tr><td>RevenueCat and Google Play</td><td>Subscriptions and payments. We never see your card details</td></tr><tr><td>Google Drive</td><td>Optional backup, see section 6</td></tr><tr><td>Speech service of your phone</td><td>If you dictate: turns your voice into text. Often this is Google’s service, which may process the audio online. We never receive the audio</td></tr><tr><td>Voice of your phone</td><td>If you tap “Listen”: reads the text aloud. Depending on the voice installed, its provider may process the text online</td></tr></tbody></table></div><p>Each provider processes data under its own terms, and may keep requests for a time for security or, depending on the service, to improve it. Some are outside the European Union, in particular in the United States and Canada.</p><p>We do not sell your data and do not use it for advertising.</p>
   </section>
-
   <section>
-    <h2>6. Children's Privacy</h2>
-    <p>AstralIA is not intended for children under 13. We do not knowingly collect personal data from children. If you believe a child has used the app, please contact us at <a href="mailto:monhoroscope.app@gmail.com">monhoroscope.app@gmail.com</a>.</p>
+    <h2>6. Google Drive backup (optional)</h2>
+    <p>If you connect Google Drive, the app copies your profile, journal, dreams and saved people to a private space in <strong>your own</strong> Drive. The app can only access that space, not your other files, and we have no access to it. Your Google email address is displayed in the app and is not sent to our server.</p><p>The use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
   </section>
-
   <section>
-    <h2>7. Changes to This Policy</h2>
-    <p>If we make significant changes, we will display a notice in the app. The last updated date is shown at the top of this page.</p>
+    <h2>7. Permissions</h2>
+    <ul><li><strong>Microphone</strong>: only while you dictate a dream or a journal entry. You can always type instead.</li><li><strong>Notifications</strong>: your reminders, scheduled on the phone.</li></ul>
   </section>
-
+  <section id="deletion">
+    <h2>8. Delete your data</h2>
+    <ul><li><strong>On your phone</strong>: Settings → “Delete all data”. This erases the profile, journal, dreams, saved people and settings. Uninstalling the app also erases this data from the phone, but not an Android or Google Drive backup if you have one.</li><li><strong>One saved person</strong>: in Compatibility, open your list of people and delete the profile.</li><li><strong>In Google Drive</strong>: Settings → Google Drive backup → “Delete the backup from Drive”. Do this before deleting the data on your phone. You can also do it from Google Drive: Settings → Manage apps.</li><li><strong>Subscription identifier or any other request</strong>: write to <a href="mailto:monhoroscope.app@gmail.com">monhoroscope.app@gmail.com</a>. We reply within one month.</li></ul><p>Deleting your data does not cancel a subscription: cancel it in Google Play.</p>
+  </section>
   <section>
-    <h2>8. Contact</h2>
-    <p>For any privacy-related questions:<br>
-    📧 <a href="mailto:monhoroscope.app@gmail.com">monhoroscope.app@gmail.com</a></p>
+    <h2>9. Your rights</h2>
+    <p>Under the GDPR you can ask to access, correct, delete or receive your data, and object to or limit its use. We process your data to provide the features you ask for, and to protect the service from abuse. Write to <a href="mailto:monhoroscope.app@gmail.com">monhoroscope.app@gmail.com</a>. You can also complain to your data protection authority, in France the <a href="https://www.cnil.fr">CNIL</a>.</p>
   </section>
-
-  <footer>
-    <span class="star">✦</span>
-    AstralIA · Privacy Policy · June 2026<br>
-    <a href="mailto:monhoroscope.app@gmail.com">monhoroscope.app@gmail.com</a>
-  </footer>
-
+  <section>
+    <h2>10. Age</h2>
+    <p>AstralAI is intended for people aged 18 and over. A parent or legal guardian may create a profile for their child: they then use the app under their own responsibility and accept this policy on the child’s behalf. If you believe a minor is using the app alone, write to us and we will help you delete the data.</p>
+  </section>
+  <section>
+    <h2>11. Changes</h2>
+    <p>We update this page when the app changes, along with the date at the top. We announce important changes in the app or in its update notes.</p>
+  </section>
+  <footer><span class="star">✦</span>AstralAI · Privacy Policy<br><a href="mailto:monhoroscope.app@gmail.com">monhoroscope.app@gmail.com</a></footer>
 </div>
 </body>
 </html>
